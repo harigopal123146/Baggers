@@ -15,7 +15,7 @@ app.use(fileuploader());// File Uploader
 // ===============   Gemini AI ==========================
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 
-const genAI = new GoogleGenerativeAI("AQ.Ab8RN6J_86Ymle_9xjmjpaxqkqKUfaH5j9cwF6VjK7jhP9HXKQ");
+const genAI = new GoogleGenerativeAI("AQ.Ab8RN6LGCo2zLNYteCVR9TSw4cJ4TvVpsIIV9YTAgYb4j-AKDg");
 const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
 async function AIFUNCTION(imgurl)
@@ -51,7 +51,8 @@ let portNo=2004;
 
 
 // ----------------- Aiven connection to node.js --------------------
-let url="mysql://avnadmin:AVNS_8wCgRIjlm0iJb7ODBNT@mysql-32b7286a-goyalharry62-1cc5.e.aivencloud.com:21459/defaultdb";
+let url="mysql://avnadmin:AVNS_1zGxzCafPgBoLvkXCmc@mysql-38bd6c13-goyalharry62-1cc5.b.aivencloud.com:21459/defaultdb";
+
 let MysqlCon=mysql.createConnection(url);
 MysqlCon.connect(function(err){
   if(err==null)
