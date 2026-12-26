@@ -15,7 +15,7 @@ app.use(fileuploader());// File Uploader
 // ===============   Gemini AI ==========================
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 
-const genAI = new GoogleGenerativeAI("AQ.Ab8RN6LGCo2zLNYteCVR9TSw4cJ4TvVpsIIV9YTAgYb4j-AKDg");
+const genAI = new GoogleGenerativeAI("AQ.Ab8RN6LlHwxw8SQnCOW8ipKVcaZGvHmpE-pxYXmXig1f-Pq2Mw");
 const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
 async function AIFUNCTION(imgurl)
